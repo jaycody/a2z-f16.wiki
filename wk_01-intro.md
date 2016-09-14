@@ -5,7 +5,7 @@
 - github pages to publish excersises
 
 ### setup github pages
-see shiffman's [gh-pages tutorial][1]
+see shiffman's [gh-pages tutorial][1]  
 1. setup repo
 2. add 'gh-pages' branch to repo
 3. set default branch to gh-pages
