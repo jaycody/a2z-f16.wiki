@@ -1,1 +1,1 @@
-this is a custom sidebar
+[this is a custom sidebar](http://jaylab.io)
