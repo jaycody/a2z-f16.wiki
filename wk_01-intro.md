@@ -1,4 +1,26 @@
-#wk_01-intro
+# wk_01-intro
 
-##setup
-###github pages
+## requirements
+- github wiki for notes
+- github pages to publish excersises
+
+### setup github pages
+see shiffman's [gh-pages tutorial][1]
+1. setup repo
+2. add 'gh-pages' branch to repo
+3. set default branch to gh-pages
+  - repo --> Settings --> Branches 
+4. delete master branch
+  - repo --> branches --> master --> trash
+5. url = username.github.io/reponame
+
+
+### git commands with gh-pages
+1. switch from master branch  
+```git checkout gh-pages```  
+2. 
+
+
+
+
+[1]:https://www.youtube.com/watch?v=8HPYsDTk17A
