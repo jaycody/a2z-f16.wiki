@@ -12,5 +12,12 @@
 ### my a2z gong-fu
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
 
+### shiffman's vid tutorials
+[setup github pages][1]  
+[1.3 Getting Text from User: Text Input][2]
+
 ### vids, tuts, & articles
 * [Ultimate JavaScript Strings](https://www.youtube.com/watch?v=ot4YGBG5Img)
+
+[1]:https://www.youtube.com/watch?v=8HPYsDTk17A
+[2]:https://youtu.be/uNQSVU0IKec?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch
