@@ -1,5 +1,10 @@
-##shiffmans vid tutorial for wk_1
-- [1.3 Getting Text from User: Text Input](https://youtu.be/uNQSVU0IKec?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch)
+### my notes for wk_01-strings
+
+### shiffmans vid tutorials for wk_1  
+[1.3 Getting Text from User: Text Input][2]
+
+
+
 
 ## First, the tech setup
 ### workflow
@@ -93,3 +98,4 @@ git push origin gh-pages
 
 
 [1]:https://www.youtube.com/watch?v=8HPYsDTk17A
+[2]:https://youtu.be/uNQSVU0IKec?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch
