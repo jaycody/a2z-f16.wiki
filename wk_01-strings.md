@@ -4,12 +4,12 @@
 - node.js
 - **http-server** node package
      - runs a local webserver to host the local dev files
-- Atom
-     - **atom-beautify** package for autoindenting code and such
-     - **atom-live-server** package (either this or http-server)
+- Atom packages
+     - **atom-beautify** for autoindenting code and such (use atom keymapping to set this to CMD+t)
+     - **atom-live-server** (either this or http-server)
 - p5.js
 
-### setup github pages - see shiffman's [gh-pages tutorial][1]  
+### setup github pages - (see shiffman's [gh-pages tutorial][1])  
 1. setup repo
 2. add 'gh-pages' branch to repo
 3. set default branch to gh-pages
