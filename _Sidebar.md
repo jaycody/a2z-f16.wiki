@@ -1,4 +1,5 @@
 ### shiffman A2Z links:
+* [A2Z tutorials - video playlist](https://youtu.be/HRANU6KtNEs?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch)
 * [shiffman's A2Z blog](http://shiffman.net/a2z/)  
 * [A2Z homework - ITP - F16](https://github.com/shiffman/A2Z-F16/wiki)  
 * [shiffman's A2Z-F16 repo](https://github.com/shiffman/A2Z-F16)  
