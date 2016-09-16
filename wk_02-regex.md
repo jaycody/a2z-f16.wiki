@@ -1,5 +1,5 @@
 ##regular expression
-a sequence of characters that describes or matches a given amount of text.
+a **search pattern** sequence of characters that describes or matches a given amount of text.
 
 ##shiffmans vid tutorial for regex
 - [2.1 Introduction to Regular Expressions](https://www.youtube.com/watch?v=7DG3kCDx53c)
