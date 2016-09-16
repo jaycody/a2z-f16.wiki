@@ -14,7 +14,7 @@
 
 ### shiffman's vid tutorials
 [setup github pages][1]  
-[1.3 Getting Text from User][2]
+[1.3 Getting Text From User: Text input][2]
 
 ### vids, tuts, & articles
 * [Ultimate JavaScript Strings](https://www.youtube.com/watch?v=ot4YGBG5Img)
