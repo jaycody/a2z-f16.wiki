@@ -4,5 +4,5 @@
 -----------------
 
 ## A2Z on [Shiffman's blog](http://shiffman.net/a2z/)
-- [wk_1-intro](http://shiffman.net/a2z/intro/)
-- [wk_2-regex](http://shiffman.net/a2z/regex/)     
+- [Intro - p5.js, javascript, and strings](http://shiffman.net/a2z/intro/)
+- [Regular Expressions](http://shiffman.net/a2z/regex/)     
