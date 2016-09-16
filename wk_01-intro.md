@@ -26,6 +26,48 @@ git commit -m "commit message"
 git push origin gh-pages
 ```
 
+## [assignment from shiffmnan's a2z repo](https://github.com/shiffman/A2Z-F16/wiki/Week-1-Homework)
+1. Add something that inspires you to [this page of references](https://github.com/shiffman/A2Z-F16/wiki/References).
+2. Read / watch
+  * [Darius Kazemi Eyeo Talk](https://vimeo.com/176981293)
+  * [Lynn Cherny Eyeo Talk](https://vimeo.com/178239200)
+  * Virtual Muse excerpt (sent via e-mail)
+3. Find a source text and manually perform one of the mashup techniques below (or one of your own invention.)  Create a webpage with the results using some combination of HTML, CSS, and/or JavaScript. Host the page on github pages (or your own server). There is no need for programming for this assignment, it's just about getting set up in an environment and starting to think about creative ways to play with text.  However, you may choose to include animated or interactive elements if you like.  Think about creative ways for the page to be "self-documenting", i.e. instructions for the text mashup, references, etc.
+   * "Cut-ups"
+      * [Cut-up Method](http://www.writing.upenn.edu/~afilreis/88v/burroughs-cutup.html) from  Leroi Jones, ed., The Moderns: An Anthology of New Writing in America (NY: Corinth Books, 1963).
+      * [Cut-up machine](http://www.languageisavirus.com/cutupmachine.html#.VfHCY51Viko)
+   * "Erasures"
+      * [Erasure Poetry](https://en.wikipedia.org/wiki/Erasure_(artform))
+      * [Make an online Erasure](http://erasures.wavepoetry.com/erasures.php?sourceid=23)
+   * "N+7" or "V+__"
+      * [N+7 technique](http://www.languageisavirus.com/articles/articles.php?subaction=showcomments&id=1161978000#.VfHDT51Viko)
+      * [N+7 machine](http://www.spoonbill.org/n+7/)
+   * Jackson Mac Low and the Diastic Technique
+      * Excerpt from Virtual Muse: Experiments In Computer Poetry pgs. 95-96
+      * [Science, Technology, and Poetry: Some Thoughts on Jackson Mac Low](http://research.amnh.org/users/mordecai/papers/jml_fest.html)
+      * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
+
+
+### Check out these examples from the ITP class
+* Name -- [link name](link url), any comments or other links
+* Joakim -- [KeyCode](https://quach90.github.io/A2Z-Week1/)
+* Becca -- [Finnegans Wake-ify](http://rebecca-ricks.com/blog/Finnegans-wakeify/index.html)
+* Isabel -- [Text Mixage](http://isabel-donlon.com/a2z/week1/) 
+* Ruta -- [Vertext](https://rutaitp.github.io/week1/)
+* Ondina -- [Walt Whitman] (https://ondinafrate.github.io/Walt-Whitman-Poem/)
+* Chelsea -- [Weight of Words] (https://chelseapfohl.github.io/weightofwords/weightofwords/)
+* Daniel -- [The Language ReCreation Machine](http://danielsilber-baker.com/pinegrowHW_week1/)
+* Chino -- [add-subtract](https://chjno.github.io/a2z/add-subtract/)
+* Jared -- [Shuffling Poems](http://www.gemuse.org/2016/09/09/a-machine-for-shuffling-poems/)
+* Jessica -- [Color Substitution](https://jessipedia.github.io/color_substitution/)
+* Leslie -- 
+* Marcela -- [ Synonyms & Uppercase letters](http://itp.marcelanowak.com/synonyms-uppercase/)
+* Nikita -- [Trini Language Mashup](http://nikitahuggins.com/Projects/A-Z/trini_mashup/)
+* Ravyn -- N+7 (https://ravynwhitley.github.io/a2zweek1hw/)
+* rebecca l -- [Permutation Nation!] (http://oldobjectsnewideas.com/_a2Z/_hw1/)
+* Serena -- [Poetry Exchange] (https://serenaparr.github.io/PoetryProgramming/)
+* Viniyata -- [Soundstories](http://itp.viniyatapany.com/programming-a2z/paz-week1/)
+* Ying -- [Clean Your Vocabulary Wall!] (http://heying.info/Vocabulary_Wall/)
 
 
 
