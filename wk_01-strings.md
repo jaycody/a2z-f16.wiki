@@ -4,12 +4,12 @@
 - node.js
 - **http-server** node package
      - runs a local webserver to serve the local dev files  
-```sudo npm install http-server -g   #global install```  
+     ```sudo npm install http-server -g   #global install```  
      - from project directory, run:  
-```http-server```  
+     ```http-server```  
      - the package returns a url of localhost + default port (eg. 127.0.0.1:8080) copy/paste to browser
      - to change the default port, or to create multiple servers, each on a different port:
-```http-server -p8099```
+     ```http-server -p8099```
 - Atom packages
      - **atom-beautify** for autoindenting code and such (use atom keymapping to set this to CMD+t)
      - **atom-live-server** (either this or http-server)
