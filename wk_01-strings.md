@@ -1,3 +1,6 @@
+##shiffmans vid tutorial for wk_1
+- [1.3 Getting Text from User: Text Input](https://youtu.be/uNQSVU0IKec?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch)
+
 ## First, the tech setup
 ### workflow
 - **github wiki** for notes
