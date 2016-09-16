@@ -19,7 +19,14 @@ see shiffman's [gh-pages tutorial][1]
 ### git commands with gh-pages
 1. switch from master branch  
 ```git checkout gh-pages```  
-2. 
+2. cloning a gh-pages repo  
+```
+git clone git@....
+git status
+git add . -A
+git commit -m "commit message"
+git push origin gh-pages
+```
 
 
 
