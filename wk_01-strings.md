@@ -1,4 +1,4 @@
-## workflow
+### workflow
 - **github wiki** for notes
 - **gh-pages** to publish exercises 
 - node.js
@@ -9,9 +9,7 @@
      - **atom-live-server** package (either this or http-server)
 - p5.js
 
-### setup github pages
-see shiffman's [gh-pages tutorial][1]  
-#### steps
+#### setup github pages - see shiffman's [gh-pages tutorial][1]  
 1. setup repo
 2. add 'gh-pages' branch to repo
 3. set default branch to gh-pages
