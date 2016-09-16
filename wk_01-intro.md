@@ -1,8 +1,6 @@
-# wk_01-intro
-
 ## requirements
-- github wiki for notes
-- github pages to publish excersises
+- **github wiki** for notes
+- **github pages** to publish exercises 
 
 ### setup github pages
 see shiffman's [gh-pages tutorial][1]  
