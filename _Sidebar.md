@@ -3,3 +3,11 @@
 * [A2Z homework - ITP - F16](https://github.com/shiffman/A2Z-F16/wiki)  
 * [shiffman's A2Z-F16 repo](https://github.com/shiffman/A2Z-F16)  
 * [A2Z References](https://github.com/shiffman/A2Z-F16/wiki/References)
+
+### my notes
+* [wk_1-strings](https://github.com/jaycody/a2z-f16/wiki/wk_01-strings)
+* [wk_2-regex](https://github.com/jaycody/a2z-f16/wiki/wk_02-regex)
+
+
+### vids, tuts, & articles
+* [Ultimate JavaScript Strings](https://www.youtube.com/watch?v=ot4YGBG5Img) - vid
