@@ -1,6 +1,13 @@
-## requirements
+## workflow
 - **github wiki** for notes
 - **gh-pages** to publish exercises 
+- node.js
+- **http-server** node package
+     - runs a local webserver to host the local dev files
+- Atom
+     - **atom-beautify** package for autoindenting code and such
+     - **atom-live-server** package (either this or http-server)
+- p5.js
 
 ### setup github pages
 see shiffman's [gh-pages tutorial][1]  
