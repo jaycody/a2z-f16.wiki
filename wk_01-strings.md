@@ -1,18 +1,16 @@
 ### my notes for wk_01-strings
 
-### shiffmans vid tutorials for wk_1  
-[1.3 Getting Text from User: Text Input][2]
+## DOM Manipulation
 
 
-
-
-## First, the tech setup
-### workflow
+-----------------------
+## tech setup & workflow
 - **github wiki** for notes
 - **gh-pages** to publish exercises 
 - node.js
 - **http-server** node package
      - runs a local webserver to serve the local dev files  
+     
 ```
 # install globally
      $ sudo npm install http-server -g
@@ -30,7 +28,8 @@
      - **atom-live-server** (either this or http-server)
 - p5.js
 
-### setup github pages - (see shiffman's [gh-pages tutorial][1])  
+### setup github pages  
+(see shiffman's [gh-pages tutorial][1])  
 1. setup repo
 2. add 'gh-pages' branch to repo
 3. set default branch to gh-pages
@@ -40,7 +39,7 @@
 5. url = username.github.io/reponame
 
 
-### git commands with gh-pages
+#### git commands with gh-pages
 1. switch from master branch  
 ```git checkout gh-pages```  
 2. cloning a gh-pages repo  
@@ -51,6 +50,8 @@ git add . -A
 git commit -m "commit message"
 git push origin gh-pages
 ```
+
+-----------
 
 ## [assignment from shiffmnan's a2z repo](https://github.com/shiffman/A2Z-F16/wiki/Week-1-Homework)
 1. Add something that inspires you to [this page of references](https://github.com/shiffman/A2Z-F16/wiki/References).
