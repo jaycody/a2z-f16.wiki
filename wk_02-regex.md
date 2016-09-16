@@ -1,6 +1,9 @@
 ##regular expression
 a sequence of characters that describes or matches a given amount of text.
 
+##shiffmans vid tutorial for regex
+- [2.1 Introduction to Regular Expressions](https://www.youtube.com/watch?v=7DG3kCDx53c)
+
 ## assignment
 Create a text processing machine as a single page app and/or design an exercise around regular expressions. Some ideas are:
   * Chop up a text into words using `split()` and rebuild the text as separate `<span>` elements that you can interact with individually.  [Here is the example I developed in class](https://github.com/shiffman/A2Z-F16/tree/gh-pages/inclass/week2/word-interact-class) and [a similar sketch I made with this week's videos](https://github.com/shiffman/A2Z-F16/tree/gh-pages/inclass/week2/word-interact-youtube).
