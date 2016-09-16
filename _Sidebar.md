@@ -13,7 +13,9 @@
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
 
 ### shiffman's vid tutorials
+##### setup
 [setup github pages][1]  
+##### Getting Text From User  
 [1.3 Getting Text From User: Text input][2]
 
 ### vids, tuts, & articles
