@@ -1,3 +1,4 @@
+## First, the tech setup
 ### workflow
 - **github wiki** for notes
 - **gh-pages** to publish exercises 
