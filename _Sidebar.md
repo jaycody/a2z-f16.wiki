@@ -8,6 +8,8 @@
 * [wk_1-strings](https://github.com/jaycody/a2z-f16/wiki/wk_01-strings)
 * [wk_2-regex](https://github.com/jaycody/a2z-f16/wiki/wk_02-regex)
 
+### my a2z gong-fu
+* [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
 
 ### vids, tuts, & articles
 * [Ultimate JavaScript Strings](https://www.youtube.com/watch?v=ot4YGBG5Img) - vid
