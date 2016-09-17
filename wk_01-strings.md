@@ -1,7 +1,9 @@
 ### my notes for wk_01-strings
 
 ## DOM Manipulation
-### [create HTML elements in p5.js][3]
+[my gung-fu for this exercise][3]
+### create HTML elements in p5.js
+
 #### create common HTML elements
 `createCanvas()`  
 `createP()`  
