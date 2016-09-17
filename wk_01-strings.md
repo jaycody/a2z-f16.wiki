@@ -1,6 +1,35 @@
 ### my notes for wk_01-strings
 
 ## DOM Manipulation
+### [create HTML elements in p5.js][3]
+#### create common HTML elements
+`createCanvas()`  
+`createP()`  
+`createDiv()`  
+`createButton()`  
+`createImg()`  
+
+#### use `createElement()` for all other elements
+`createElement('<HTML tag>', '<content>');`  
+example  
+
+`createElement('h1', 'created by createElement');`  
+
+### manipulate DOM elements
+The create functions make objects that hold all the information about that element and allow you to execute functions on that object. Example: Call the following functions on HTML objects.  
+`position()` - applies absolute positioning to an element   
+`html()`  - change the CONTENT of an element
+
+
+-----------------
+## Misc
+`clear()` when called in draw instead of `background()` makes the canvas transparent
+
+
+
+
+
+
 
 
 -----------------------
@@ -15,7 +44,7 @@
 # install globally
      $ sudo npm install http-server -g
 
-# start webserver inside project directory 
+# start webserver inside root of project directory
      $ http-server
 # the package returns a url of localhost + default port (127.0.0.1:8080). copy paste to browser
 
@@ -23,10 +52,15 @@
      $ http-server -p8099
      $ http-server -p8100
 ```
+- A note about a dynamic root using http-server 
+  - start http-server in jaycody/ to give local dev server the same root position as the live gh-pages server jaylab.io/ . Otherwise the root folders will be offset by the depth in which http-server is running inside of a gh-pages based project.  I *could* run http-server deep inside a project, serving up a particular exercise, for example, but the paths to root (and the p5 libraries) from the project's index. would be incorrect, resulting in a 404)
+- LiveReload
+  - to auto update upon change.  works in conjunction with http-server 
 - Atom packages
      - **atom-beautify** for autoindenting code and such (use atom keymapping to set this to CMD+t)
      - **atom-live-server** (either this or http-server)
 - p5.js
+
 
 ### setup github pages  
 (see shiffman's [gh-pages tutorial][1])  
@@ -38,6 +72,7 @@
   - repo --> branches --> master --> trash
 5. url = username.github.io/reponame
 
+#### can gh-pages retain symlinks? 
 
 #### git commands with gh-pages
 1. switch from master branch  
@@ -100,3 +135,4 @@ git push origin gh-pages
 
 [1]:https://www.youtube.com/watch?v=8HPYsDTk17A
 [2]:https://youtu.be/uNQSVU0IKec?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch
+[3]:http://jaylab.io/a2z-f16/wk_01-dom/01-create_html/
