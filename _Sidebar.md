@@ -13,7 +13,8 @@
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
 
 ### shiffman's vid tutorials
-* [setup github pages][1]    
+* [setup github pages][1]
+* [Manipulate DOM Elements][3]    
 * [1.3 Text Input][2]
 
 ### vids, tuts, & articles
@@ -21,3 +22,4 @@
 
 [1]:https://www.youtube.com/watch?v=8HPYsDTk17A
 [2]:https://youtu.be/uNQSVU0IKec?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch
+[3]:https://www.youtube.com/watch?v=YfaJ20vXcK8
