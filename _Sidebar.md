@@ -11,6 +11,7 @@
 
 ### my a2z gong-fu
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
+* [wk_01-dom/01-create_html](http://jaylab.io/a2z-f16/wk_01-dom/01-create_html/)
 
 ### shiffman's vid tutorials
 * [setup github pages][1]
