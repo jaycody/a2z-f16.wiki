@@ -38,7 +38,7 @@ The create functions make objects that hold all the information about that eleme
 ## Misc
 `clear()` when called in draw instead of `background()` makes the canvas transparent
 
-### create a remote branch
+### Git: create a new remote branch
 1. create the new branch locally
 `git checkout -b <branch-name>`  
 `git checkout -b devTest`
