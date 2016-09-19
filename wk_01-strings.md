@@ -22,11 +22,55 @@ The create functions make objects that hold all the information about that eleme
 `position()` - applies absolute positioning to an element   
 `html()`  - change the CONTENT of an element
 
+### Handling DOM Events with Callbacks
+
+### Interact with DOM with sliders, buttons and text inputs
+
+### Other events and inputs  
+[7.6 shiffman vid][4]
+`mouseOver()`  
+`mouseOut()`  
+`changed()`
+`input()`
+
 
 -----------------
 ## Misc
 `clear()` when called in draw instead of `background()` makes the canvas transparent
 
+### create a remote branch
+1. create the new branch locally
+`git checkout -b <branch-name>`  
+`git checkout -b devTest`
+
+2. Push to create the new branch on the remote server.  Use the '-u' option to set the upstream branch such that a subsequent pull will pull this new branch  
+`git push -u <remote-name> <local-branch-name>`
+`git push -u origin devTest`
+
+3. Teammates reach the branch with:
+`git fetch`  
+`git checkout origin/devTest`
+
+4. Having used '-u' to specifiy upstream, I can continue to work on my branch with 
+`git push`
+
+5. Teammates can push to my branch by pusing explicitly
+`git push origin HEAD:refs/heads/my_branch`
+
+6. or teammates can track my branch to avoid all the extra arguments to push
+`git checkout --track -b my_branch origin/my_branch` 
+`git commit`  
+`git push`  
+
+7. simplified in git2.0 by configuring git with 
+`git config --global push.default current`  
+`git push -u` will now track remote branches on same name (w/o adding the extra options)  
+
+8. To pull and update ALL remote branchs  
+`git remote update`
+
+9. To list all branches
+`git branch`
 
 
 
@@ -138,3 +182,4 @@ git push origin gh-pages
 [1]:https://www.youtube.com/watch?v=8HPYsDTk17A
 [2]:https://youtu.be/uNQSVU0IKec?list=PLRqwX-V7Uu6YrbSJBg32eTzUU50E2B8Ch
 [3]:http://jaylab.io/a2z-f16/wk_01-dom/01-create_html/
+[4]:https://www.youtube.com/watch?v=HsDVz2_Qgow&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=6
