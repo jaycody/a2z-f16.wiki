@@ -49,13 +49,13 @@ Then call mousePressed on the button itself, such that when the mouse is pressed
 **When I press the mouse on the button, I want THIS to happen**  
 **When I press the mouse on the button, I want THIS CALLBACK to be EXECUTED**  
 
-`button.mousePressed(executeThisFunction())`
+`button.mousePressed(executeThisFunction)`
 
 thus  
 ```
 function setup(){
   button = createButton("this button here");
-  button.mousePressed(changeColor());
+  button.mousePressed(changeColor);
 }
 
 function changeColor(){
