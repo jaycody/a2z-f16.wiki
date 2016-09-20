@@ -4,11 +4,13 @@
 -----------------
 
 ### my notes wiki pages
+* [wk_1-DOM](https://github.com/jaycody/a2z-f16/wiki/wk_01-DOM)
 * [wk_1-strings](https://github.com/jaycody/a2z-f16/wiki/wk_01-strings)
 * [wk_2-regex](https://github.com/jaycody/a2z-f16/wiki/wk_02-regex)
 
 ### my a2z gong-fu via gh-pages
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
+* [01-dom/02-callbacks](http://jaylab.io/a2z-f16/wk_01-dom/02-callbacks)
 
 course overview
 -----------
