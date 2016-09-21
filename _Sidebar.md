@@ -14,6 +14,8 @@
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
 * [wk_01-dom/01-create_html](http://jaylab.io/a2z-f16/wk_01-dom/01-create_html/)
 * [wk_01-dom/02-callbacks](http://jaylab.io/a2z-f16/wk_01-dom/02-callbacks/)
+* [01-dom/03-inputs](http://jaylab.io/a2z-f16/wk_01-dom/02-inputs)
+
 
 
 ### shiffman's vid tutorials

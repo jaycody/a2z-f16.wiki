@@ -11,6 +11,8 @@
 ### my a2z gong-fu via gh-pages
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
 * [01-dom/02-callbacks](http://jaylab.io/a2z-f16/wk_01-dom/02-callbacks)
+* [01-dom/03-inputs](http://jaylab.io/a2z-f16/wk_01-dom/02-inputs)
+
 
 course overview
 -----------
