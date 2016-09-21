@@ -78,7 +78,41 @@ function draw(){
 
 ### DOM interaction with sliders, buttons and text inputs
 [7.5 shiffman vid][7]
+callback - when I select/slide/enter, I want function foo to be executed.  
 
+##### slider
+Create the slider  
+`slider1 = createSlider(min, max, startingValue);`  
+
+To get the value from the slider  
+`slider1.value();`
+
+##### text input field  
+Create empty text field:  
+`createInput();`  
+
+Create text field with initialized text  
+`input = createInput('type your name here');`
+
+How do you access the text input?  The `value()` function pulls out the current value of the text input box  
+`input.value();`
+
+Such that  
+`text(input.value(), 10, 10);`  
+
+##### Control DOM element with text input field  
+```
+// in setup
+input = createInput('type new DOM element');
+nameP = createP('this is a createP paragraph');
+
+// in draw
+text(input.value(), 10, height*.8);
+nameP.html(input.value());
+```
+
+
+----------------
 ### Other events and inputs  
 [7.6 shiffman vid][4]  
 `mouseOver()`  
@@ -86,8 +120,10 @@ function draw(){
 `changed()`  
 `input()`
 
-
+### Basics of CSS
+[7.7 shiffman vid][4]  
 -----------------
+
 ## Misc
 `clear()` when called in draw instead of `background()` makes the canvas transparent
 
@@ -100,3 +136,4 @@ function draw(){
 [6]:https://www.youtube.com/watch?v=YfaJ20vXcK8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=3
 [7]:https://www.youtube.com/watch?v=lAtoaRz78I4&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=2
 [8]:https://www.youtube.com/watch?v=587qclhguQg&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&index=5
+[9]:https://www.youtube.com/watch?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX&v=zGL8q8iQSQw
