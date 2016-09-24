@@ -120,6 +120,20 @@ nameP.html(input.value());
 `changed()`  
 `input()`
 
+simple callback example  
+```
+var button = createButton();
+button.mousePressed(doThisFunction); //callback
+
+function doThisFunction(){  
+}
+```
+
+
+
+
+
+-----------------
 ### Basics of CSS
 [7.7 shiffman vid][4]  
 -----------------
