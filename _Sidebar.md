@@ -6,9 +6,10 @@
 * [A2Z References](https://github.com/shiffman/A2Z-F16/wiki/References)
 
 ### my notes
-* [wk_1-DOM](https://github.com/jaycody/a2z-f16/wiki/wk_01-DOM)
-* [wk_1-strings](https://github.com/jaycody/a2z-f16/wiki/wk_01-strings)
-* [wk_2-regex](https://github.com/jaycody/a2z-f16/wiki/wk_02-regex)
+* [wk_01-DOM](https://github.com/jaycody/a2z-f16/wiki/wk_01-DOM)
+* [wk_01-strings](https://github.com/jaycody/a2z-f16/wiki/wk_01-strings)
+* [wk_02-regex](https://github.com/jaycody/a2z-f16/wiki/wk_02-regex)
+* [wk_08-node_api](https://github.com/jaycody/a2z-f16/wiki/wk_08-node_api)
 
 ### my a2z gong-fu
 * [jaylab.io/a2z-f16](http://jaylab.io/a2z-f16)
