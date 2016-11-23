@@ -70,3 +70,48 @@ npm install
 ______________
 
 #### Cannot GET /
+
+
+## ROUTES with Express
+#### Request-Response Protocol
+##### GET request includes CALLBACK
+Callback triggered when the route is accessed  
+```
+app.get('/someroute', sayHello);
+
+function sayHello(request, reponse){
+  response.send('Say Hello');
+}
+```
+
+#### request.params PROPERTY
+Use `params` to access search terms in the url, those that follow ':'
+```
+app.get('/someroute/:entername', sayHello);
+
+function sayHello(request, reponse){
+  var data = request.params;
+  var name = data.entername;
+  response.send('Say Hello to ' + name);
+}
+```
+
+#### request.query PROPERTY
+Use `query` to access data associated with a user's `request`  
+`http://server.com/someroute?name=Jason`  
+The value of `name` can be accessed via `query` property of `request`  
+
+```
+// given http://server.com/someroute?name=Jason
+
+app.get('/someroute', sayHello);
+
+function sayHello(request, response){
+  var name = request.query.name;
+  response.send("Hello " + name);
+}
+```
+
+
+
+
