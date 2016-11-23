@@ -97,6 +97,7 @@ function sayHello(request, reponse){
 ```
 
 #### request.query PROPERTY
+`var name = request.query.variableFoo`  
 Use `query` to access data associated with a user's `request`  
 `http://server.com/someroute?name=Jason`  
 The value of `name` can be accessed via `query` property of `request`  
@@ -111,6 +112,15 @@ function sayHello(request, response){
   response.send("Hello " + name);
 }
 ```
+
+### URL query string vs REST API 
+##### REST
+> Representational_state_transfer)   
+
+- Instead of a query string `../someroute?name=Jason`, the API pulls out command and parameters forom the route itself.
+- 'variables' are notated by a ':' in the URL
+- variables are accessed via the `params` property  
+`app.get('/hello/:name/:age', sayHello)`  
 
 
 
