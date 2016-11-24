@@ -24,21 +24,23 @@ Node works!
 $ npm init    
 ```
 
-#### create node_modules 
+#### create node_modules
 ```
 #will install all modules listed as dependencies in package.json.
 npm install
 ```
-
-#### install Express.js
-'a fast, unopinionated minimulist, web framework for node.js'  
-`npm install express --save`  
+## Express.js
+'a fast, unopinionated minimulist, web framework for node.js'    
 [http://expressjs.com/](http://expressjs.com/)  
+#### install Express.js
+`npm install express --save`  
 
-##### what is Express.js
-- Express includes hooks for the usual things you want to do with a web server:
-  - hosting files and
-  - getting query input from a user.
+
+##### what is Express.js?
+Express includes hooks for the usual things you want to do with a web server:
+- serving static files
+- hosting files and
+- getting query input from a user.
 - Once it’s installed, the way to access code from a node package is through the `require()` function.  
 > `var express = require('express');`
 
