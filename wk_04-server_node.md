@@ -115,7 +115,7 @@ function sayHello(request, response){
 }
 ```
 
-### URL query string vs REST API 
+### URL query string vs REST API
 ##### REST
 > Representational_state_transfer)   
 
@@ -127,7 +127,18 @@ function sayHello(request, response){
 #### RESTful routes with parameters
 
 
-#### Sentiment Analysis API 
+#### Sentiment Analysis API
+_________________
 
-
-
+## node's File System module (fs)
+### load and read a file with fs.readFileSync
+```
+var fs = require('fs');
+var data = fs.readFileSync('words.json');
+var words = JSON.parse(data);
+console.log(words);  // reads the raw data (looks like hex '<Buffer 7b 0a 20 20....')
+```
+#### fs.readFileSync
+Synchronous read from a file means nothing else will happen until this finishes. Nothing will happen simultaneously.  No callback loops will be initiated.  Compare to `fs.readFile`
+#### JSON.parse(data)
+This reads the raw data which would otherwise look like hexadecimal or something like `<Buffer 7b 0a 20 20....`
